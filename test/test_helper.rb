@@ -1,0 +1,6 @@
+require "minitest/autorun"
+require_relative "../lib/item"
+require_relative "../lib/tax_rules/tax_rule"
+require_relative "../lib/tax_rules/basic_sales_tax_rule"
+require_relative "../lib/tax_rules/import_duty_rule"
+require_relative "../lib/receipt"
